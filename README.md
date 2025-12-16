@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Novacrust Crypto Checkout Widget
 
-## Getting Started
+A small crypto checkout widget built with Next.js (App Router), TypeScript, and Tailwind CSS based on the Novacrust frontend assessment Figma design. [https://www.figma.com/design/FRfbMHys4JINX4V9qBxgbf/Frontend-Assessment?node-id=1-5&t=ZmMR2DXUP2GRP47P-0]
 
-First, run the development server:
+## Tech Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Next.js (App Router) with TypeScript
+- Tailwind CSS
+- React client components for form handling
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Screens Implemented
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **/checkout** – Main crypto-to-cash widget:
+  - Tabs for flow selection
+  - “You pay / You receive” amounts with token chips
+  - “Pay from / Pay to” selectors
+  - Basic amount validation and loading state
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **/success** – Transaction processing screen:
+  - Shows status, amount, currencies, and transaction ID
+  - Reads data from URL search parameters
 
-## Learn More
+## Assumptions & Trade-offs
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Focused on UI fidelity, component structure, and a simple flow; no real blockchain or backend integration.
+- Validation kept intentionally light (amount > 0 only) to stay within the suggested 4–6 hour scope.
